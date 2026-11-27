@@ -1,0 +1,33 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Private environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Generated video and audio files
+uploads/
+outputs/
+temp/
+*.mp4
+*.mp3
+*.wav
+
+# Testing and cache
+.pytest_cache/
+.coverage
+.mypy_cache/
+
+# VS Code and operating system
+.vscode/
+.DS_Store
+Thumbs.db
